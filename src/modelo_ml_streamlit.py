@@ -44,7 +44,7 @@ def prediccion_o_inferencia(pipeline_de_test, datos_de_test):
     return predicciones, predicciones_sin_escalar, datos_de_test
 
 #Diseno de la Interface
-st.title("Proyecto Modelo ML - Kevin Adier Inofuente Colque 3 - DATAPATH")
+st.title("Proyecto Modelo ML - Kevão Adier Inofuente Colque")
 
 image = Image.open('src/images/datapath-logo.png') #COMPLETAR CON UNA IMAGEN
 st.image(image, use_container_width=True) #use_column_width esta "deprecated"
