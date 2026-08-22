@@ -1,9 +1,9 @@
 name: Deploy to Cloud Run
 
 env:
-  SERVICE_NAME: servicio-streamlit-kevin-inofuente-colque
-  PROJECT_ID: datapath-mlops-kevin-inofuente
-  DOCKER_IMAGE_URL: us-central1-docker.pkg.dev/datapath-mlops-kevin-inofuente/repositorio-mlops-streamlit-regresion-casas/imagen-deploy-streamlit-cicd
+  SERVICE_NAME: servicio-streamlit-modelo-de-ml-clasico
+  PROJECT_ID: datapath-ai17-kevin-inofuente
+  DOCKER_IMAGE_URL: us-central1-docker.pkg.dev/datapath-ai17-kevin-inofuente/repositorio-streamlit-regresion-casas/imagen-deploy-streamlit-cicd
 
 on:
   push:
@@ -47,4 +47,4 @@ jobs:
             --platform managed \
             --region us-central1 \
             --allow-unauthenticated \
-            --service-account=conexion-regresion-casas-githu@datapath-mlops-kevin-inofuente.iam.gserviceaccount.com
+            --service-account=deploy-langchain-agente-inmobi@datapath-ai17-kevin-inofuente.iam.gserviceaccount.com

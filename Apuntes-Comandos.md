@@ -1,10 +1,8 @@
-## Paso 0: Entra al Container con "DevContainer: Reopen in Container"
-
 ## Paso 1: Vinculación
 gcloud init
 
 ## Paso 2: Creación del repositorio en Artifact Registry (GCP)
-gcloud artifacts repositories create repositorio-mlops-streamlit-regresion-casas --repository-format docker --project datapath-mlops-kevin-inofuente --location us-central1
+gcloud artifacts repositories create repositorio-streamlit-regresion-casas --repository-format docker --project datapath-ai17-kevin-inofuente --location us-central1
 
 ## Paso 3: Crear el repositorio de github
 
